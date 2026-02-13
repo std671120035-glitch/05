@@ -1,0 +1,43 @@
+{
+  "name": "panit671120035",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.4.0",
+    "@prisma/client": "^7.4.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@vueuse/core": "^14.2.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.4",
+    "lucide-vue-next": "^0.563.0",
+    "nuxt": "^4.3.1",
+    "nuxt-auth-utils": "^0.5.28",
+    "nuxt-security": "^2.5.1",
+    "pg": "^8.18.0",
+    "radix-vue": "^1.9.17",
+    "reka-ui": "^2.8.0",
+    "shadcn-nuxt": "^2.4.3",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^4.1.18",
+    "vue": "^3.5.28",
+    "vue-router": "^4.6.4",
+    "vue-sonner": "^2.0.9"
+  },
+  "devDependencies": {
+    "@morev/vue-transitions": "^3.0.5",
+    "@types/pg": "^8.16.0",
+    "@vee-validate/zod": "^4.15.1",
+    "prisma": "^7.4.0",
+    "typescript": "^5.9.3",
+    "vee-validate": "^4.15.1",
+    "zod": "^3.25.76"
+  }
+}

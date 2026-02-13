@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npx prisma generate:*)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:/c/Windows/System32:$PATH\")",
+      "Bash(npx nuxt build)",
+      "Bash(findstr:*)"
+    ]
+  }
+}
